@@ -1,0 +1,18 @@
+# Archivos de bytecode y compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de entorno virtual (carpetas que contienen las librerías)
+venv/
+.venv/
+env/
+
+# Archivos de configuración y caché del editor VS Code
+# Si no usas extensiones o settings especiales, puedes omitir esta línea
+.vscode/
+
+# Logs y archivos temporales
+*.log
+*.tmp
